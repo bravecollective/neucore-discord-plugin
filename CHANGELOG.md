@@ -1,5 +1,9 @@
 # Changelog:
 
+## 5.3.0, 2026-12-17
+
+- Updated `tkhamez/neucore-plugin` to 6.4.0
+
 ## 5.2.0, 2026-11-08
 
 - The invitation now works with a session cookie with `SameSite=Strict`.

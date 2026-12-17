@@ -16,6 +16,7 @@ class ServiceTest extends TestCase
             new PluginConfiguration(0, '', true, [], ''),
             new TestFactory()
         );
+        /** @noinspection PhpConditionAlreadyCheckedInspection */
         $this->assertInstanceOf(ServiceInterface::class, $implementation);
     }
 }
